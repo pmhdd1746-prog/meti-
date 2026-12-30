@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f0e7">
+<title>مخصوص خانوم گلیییی 🤎</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&family=Gulzar&display=swap');
+:root{--cream:#f6f0e7;--paper:#fffdf8;--brown:#76513b;--dark:#4c3327;--soft:#b58c6d;--line:#e6d8c8}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at top,#fffdf8 0,#f6f0e7 55%,#eee2d4 100%);color:var(--dark);font-family:Vazirmatn,Tahoma,sans-serif;min-height:100vh}
+.wrap{width:min(720px,92%);margin:0 auto;padding:34px 0 56px}
+header{text-align:center;margin-bottom:24px}
+.eyebrow{font-size:12px;letter-spacing:1px;color:#9a765b}
+h1{font-family:Gulzar,serif;font-size:clamp(32px,7vw,48px);font-weight:400;margin:8px 0;color:var(--brown)}
+.sub{color:#92745e;font-size:14px}
+.card{background:rgba(255,253,248,.88);border:1px solid var(--line);border-radius:24px;padding:clamp(20px,5vw,34px);box-shadow:0 14px 40px rgba(89,59,39,.08);margin:18px 0}
+.envelope-area{text-align:center;padding:22px 10px 28px}
+.envelope{position:relative;width:min(280px,76vw);height:178px;margin:22px auto 20px;background:#a77d5e;border-radius:9px;box-shadow:0 12px 24px #76513b2a;cursor:pointer;transition:transform .25s}
+.envelope:hover{transform:translateY(-4px)}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 49%,#8d674e 50%) left/50% 100% no-repeat,linear-gradient(215deg,transparent 49%,#956e53 50%) right/50% 100% no-repeat;border-radius:9px}
+.flap{position:absolute;z-index:2;left:0;right:0;top:0;height:100px;background:#b58c6d;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s;filter:drop-shadow(0 3px 2px #65432c33)}
+.seal{position:absolute;z-index:3;top:76px;left:50%;transform:translateX(-50%);width:42px;height:42px;border-radius:50%;background:#76513b;color:#fff5e9;display:grid;place-items:center;font-size:20px;box-shadow:0 3px 8px #4c332755}
+.envelope-label{position:absolute;z-index:1;left:0;right:0;bottom:25px;color:#fff9f1;font-family:Gulzar,serif;font-size:25px;text-shadow:0 1px 2px #593b29}
+.opened .flap{transform:rotateX(180deg)}
+button{font:inherit;border:0;border-radius:999px;padding:12px 22px;background:var(--brown);color:#fffaf3;cursor:pointer;box-shadow:0 5px 14px #76513b25;transition:.2s}
+button:hover{background:var(--dark);transform:translateY(-1px)}
+button.secondary{background:#eadccd;color:var(--dark);box-shadow:none}
+.hint{font-size:13px;color:#9a7b63;margin-top:8px}
+.hidden{display:none!important}
+.section-title{font-family:Gulzar,serif;font-size:27px;font-weight:400;color:var(--brown);margin:0 0 12px}
+.letter{line-height:2.15;font-size:15px;white-space:pre-line}
+.center{text-align:center}
+.divider{height:1px;background:linear-gradient(to left,transparent,var(--line),transparent);margin:22px 0}
+.reveal{margin-top:15px}
+.message-box{background:#f8f2e9;border:1px solid #eadccd;border-radius:18px;padding:20px;line-height:2.05;white-space:pre-line}
+.counter{font-size:clamp(34px,9vw,52px);font-weight:700;color:var(--brown);line-height:1.2;margin:10px 0}
+.small{font-size:13px;color:#92745e}
+.kiss{background:#f7eee5;border:1px dashed #c7a98e;border-radius:18px;padding:20px;text-align:center}
+footer{text-align:center;color:#a18772;font-size:12px;margin-top:26px}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header>
+  <div class="eyebrow">یک یادگاری کوچولو، با کلی ذوق</div>
+  <h1>مخصوص خانوم گلیییی</h1>
+  <div class="sub">سفید، کرم و قهوه‌ای؛ درست به سلیقه‌ی تو 🤎</div>
+</header>
+
+<section class="card envelope-area" id="welcome">
+  <div class="small">یه نامه کوچولو فقط برای تو...</div>
+  <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="باز کردن پاکت نامه">
+    <div class="flap"></div><div class="seal">♡</div>
+    <div class="envelope-label">برای خانوم گلیییی</div>
+  </div>
+  <button id="openBtn">باز کردن نامه 💌</button>
+  <div class="hint">برای دیدن نامه، روی پاکت یا دکمه بزن</div>
+</section>
+
+<section class="card hidden" id="letterSection">
+  <h2 class="section-title">یه نامه برای تو 🤎</h2>
+  <div class="letter">سلام خانوم گلیییی من 🤎
+
+نمی‌دونم وقتی داری این نامه رو می‌خونی چه حسی داری، ولی می‌خوام بدونی که این صفحه رو با کلی ذوق و فکر برای تو درست کردم.
+
+راستش بعضی آدما بدون اینکه خودشون متوجه بشن، با حضورشون یه حس قشنگ به روزهای آدم اضافه می‌کنن.
+
+برای من تو یکی از همون آدمایی.
+
+از شوخی‌هات گرفته تا حرف زدنت و حتی اون اخلاق‌های خاص خودت، هر کدوم یه جوری برام دوست‌داشتنیه.
+
+نمی‌خوام با حرف‌های بزرگ و عجیب غریب خسته‌ات کنم؛ فقط می‌خوام بدونی که از آشنایی باهات خوشحالم و امیدوارم کلی خاطره قشنگ در کنار هم بسازیم.
+
+مراقب خودت باش خانوم گلی 🤎</div>
+  <div class="divider"></div>
+  <div class="center"><button id="surpriseBtn">هنوز یه سورپرایز دیگه مونده... 🎁</button>
+  <div class="message-box reveal hidden" id="surprise">فکر کردی همه چی همین بود؟ 😂
+
+یه چیزی هست که شاید بهت نگفته باشم...
+
+بین تمام اتفاقات معمولی روزمره، بعضی وقتا یه پیام از تو یا حتی یه گفت‌وگوی کوتاه باهات می‌تونه روز آدم رو قشنگ‌تر کنه.
+
+خلاصه که حواست باشه خانوم گلی، بودنت ارزشمنده! 🤎</div></div>
+</section>
+
+<section class="card hidden" id="counterSection">
+  <div class="center">
+    <h2 class="section-title">از روزی که با هم آشنا شدیم تا امروز...</h2>
+    <div class="counter" id="days">—</div>
+    <div>روز از آشنایی قشنگمون گذشته 🤎</div>
+    <div class="small" style="margin-top:8px">۵ جولای ۲۰۲۶</div>
+  </div>
+</section>
+
+<section class="card hidden" id="supportSection">
+  <h2 class="section-title">یه حرف مهم برای خانوم گلی 🤎</h2>
+  <div class="letter">خانوم گلیییی 🤎
+
+می‌خوام یه چیزی رو همیشه یادت بمونه...
+
+من بهت اعتماد دارم و مطمئنم که از پس چیزهایی که براشون تلاش می‌کنی برمیای.
+
+پس درست رو بخون، برای آرزوهات بجنگ و هیچ‌وقت از هدفت دست نکش.
+
+شاید بعضی روزها خسته بشی یا فکر کنی مسیرت سخته، ولی بدون که توانایی رسیدن به چیزهایی که می‌خوای رو داری.
+
+من دوست دارم همیشه پیشرفتت رو ببینم و ببینم که به چیزهایی که آرزوشون رو داری می‌رسی.
+
+به خودت ایمان داشته باش خانوم گلی، چون من بهت ایمان دارم. 🤎</div>
+</section>
+
+<section class="card hidden" id="kissSection">
+  <div class="kiss">
+    <div class="section-title">یه درخواست کاملاً جدی! 😂</div>
+    <p>بوس‌های طلبم رو کی می‌دی؟ 😂💋</p>
+    <button id="kissBtn">بررسی بدهی‌ها 💌</button>
+    <div class="message-box reveal hidden" id="kissMessage">خانوم گلیییی!
+
+طبق محاسبات دقیق و کاملاً علمی بنده، تعداد بوس‌های طلب اینجانب هنوز تسویه نشده! 😂
+
+لطفاً در اسرع وقت نسبت به پرداخت بدهی اقدام فرمایید.
+
+با تشکر،
+طلبکار همیشگی شما 🤎</div>
+  </div>
+</section>
+<footer>با کلی ذوق، مخصوص خانوم گلیییی 🤎</footer>
+</main>
+<script>
+const envelope=document.getElementById('envelope');
+const openBtn=document.getElementById('openBtn');
+let opened=false;
+function openLetter(){
+ if(opened)return; opened=true;
+ envelope.classList.add('opened');
+ document.getElementById('letterSection').classList.remove('hidden');
+ document.getElementById('counterSection').classList.remove('hidden');
+ document.getElementById('supportSection').classList.remove('hidden');
+ document.getElementById('kissSection').classList.remove('hidden');
+ openBtn.textContent='نامه باز شد 🤎';
+ setTimeout(()=>document.getElementById('letterSection').scrollIntoView({behavior:'smooth',block:'start'}),450);
+}
+envelope.addEventListener('click',openLetter);
+envelope.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter();}});
+openBtn.addEventListener('click',openLetter);
+document.getElementById('surpriseBtn').addEventListener('click',()=>{
+ const el=document.getElementById('surprise');el.classList.toggle('hidden');
+ document.getElementById('surpriseBtn').textContent=el.classList.contains('hidden')?'هنوز یه سورپرایز دیگه مونده... 🎁':'سورپرایزت اینجاست 🤎';
+});
+document.getElementById('kissBtn').addEventListener('click',()=>document.getElementById('kissMessage').classList.toggle('hidden'));
+function updateDays(){
+ const start=new Date(2026,6,5); const today=new Date(); today.setHours(0,0,0,0);
+ const diff=Math.floor((today-start)/86400000);
+ document.getElementById('days').textContent=diff>=0?diff.toLocaleString('fa-IR'):'به‌زودی...';
+}
+updateDays();
+</script>
+</body>
+</html>
